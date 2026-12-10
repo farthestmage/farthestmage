@@ -12,7 +12,7 @@ B.E. Information Technology student at UIET, Panjab University (class of 2027), 
 |---|---|---|
 | [**Blockix**](https://github.com/farthestmage/blockix) | Chrome extension that covers blocked sites with a full-screen overlay in a closed Shadow DOM, using only a content script. Has CI and architecture docs. | TypeScript, React, Manifest V3, Vite, GitHub Actions |
 | [**PDF RAG + question generation**](https://github.com/farthestmage/PDF-Embedding-and-Question-generation-system) | Fully local RAG over your PDFs: generates practice questions and answers yours with source citations. Uses incremental chunk indexing. | Python, Flask, LangChain, ChromaDB, Ollama |
-| [**EventSecure**](https://github.com/farthestmage/EventSecure) | Event management with password + webcam face verification. | Next.js, Flask, face_recognition, PostgreSQL |
+| [**Swipe**](https://github.com/farthestmage/Swipe) | Full-stack dating and discovery app with Tinder-style swiping, interest-based profile recommendations, cursor-based pagination, and mutual matching. | Next.js, TypeScript, PostgreSQL, Prisma |
 | [**NeetCode submissions**](https://github.com/farthestmage/neetcode-submissions) | My DSA practice, synced automatically from NeetCode. | Python |
 
 ### Tech
